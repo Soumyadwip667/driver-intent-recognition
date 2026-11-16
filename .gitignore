@@ -1,33 +1,6 @@
-# Virtual Environment
 venv/
-*.venv
-
-# Data (too large for git)
-data/raw/
-data/processed/
-*.gdf
-*.edf
-*.h5
-*.npy
-
-# Python
+data/
+download.log
+nohup.out
 __pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
-
-# IDE
-.vscode/
-.idea/
-
-# ML artifacts
-checkpoints/
-logs/
-*.ckpt
-*.pth
-*.pt
-
-# OS
-.DS_Store
-Thumbs.db
+*.mat
