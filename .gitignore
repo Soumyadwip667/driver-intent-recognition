@@ -4,3 +4,5 @@ download.log
 nohup.out
 __pycache__/
 *.mat
+*.bak
+*.npz
