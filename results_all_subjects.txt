@@ -12,9 +12,4 @@ VPgal.mat EEG 0.89 veh 1.00 res 0.55 | EEG 0.79 veh 0.98 res 0.57 | EEG 0.65 veh
 VPgam.mat EEG 0.91 veh 0.99 res 0.53 | EEG 0.68 veh 0.98 res 0.52 | EEG 0.64 veh 0.96 res 0.54
 VPih.mat EEG 0.92 veh 1.00 res 0.47 | EEG 0.82 veh 0.95 res 0.56 | EEG 0.79 veh 0.93 res 0.51
 VPii.mat EEG 0.93 veh 1.00 res 0.52 | EEG 0.89 veh 0.99 res 0.56 | EEG 0.91 veh 0.99 res 0.54
-
-MEAN over 14 subjects
--2.0..-1.5 s: EEG 0.911  vehicle 0.993  EEG-residual 0.549
--1.0..-0.5 s: EEG 0.798  vehicle 0.970  EEG-residual 0.561
--0.5..0.0 s: EEG 0.762  vehicle 0.954  EEG-residual 0.548
 VPja.mat EEG 0.89 veh 0.99 res 0.53 | EEG 0.79 veh 0.99 res 0.53 | EEG 0.77 veh 0.97 res 0.56
