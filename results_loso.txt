@@ -1,0 +1,63 @@
+eeg VPae AUC 0.617
+eeg VPbad AUC 0.781
+eeg VPbba AUC 0.628
+eeg VPdx AUC 0.642
+eeg VPgaa AUC 0.755
+eeg VPgab AUC 0.772
+eeg VPgac AUC 0.598
+eeg VPgae AUC 0.540
+eeg VPgag AUC 0.887
+eeg VPgah AUC 0.707
+eeg VPgal AUC 0.738
+eeg VPgam AUC 0.619
+eeg VPih AUC 0.766
+eeg VPii AUC 0.738
+eeg VPja AUC 0.767
+
+== eeg ==
+per-subject AUC mean 0.704  >0.5: 15/15  Wilcoxon p=0.0000
+pooled AUC 0.705  ECE 0.074  Brier 0.224
+error at coverage 100%: 0.337  80%: 0.309  60%: 0.281  40%: 0.264  20%: 0.245 
+
+eeg_resid VPae AUC 0.306
+eeg_resid VPbad AUC 0.460
+eeg_resid VPbba AUC 0.434
+eeg_resid VPdx AUC 0.410
+eeg_resid VPgaa AUC 0.421
+eeg_resid VPgab AUC 0.589
+eeg_resid VPgac AUC 0.435
+eeg_resid VPgae AUC 0.461
+eeg_resid VPgag AUC 0.789
+eeg_resid VPgah AUC 0.334
+eeg_resid VPgal AUC 0.460
+eeg_resid VPgam AUC 0.428
+eeg_resid VPih AUC 0.600
+eeg_resid VPii AUC 0.431
+eeg_resid VPja AUC 0.510
+
+== eeg_resid ==
+per-subject AUC mean 0.471  >0.5: 4/15  Wilcoxon p=0.8961
+pooled AUC 0.495  ECE 0.003  Brier 0.251
+error at coverage 100%: 0.492  80%: 0.498  60%: 0.503  40%: 0.515  20%: 0.528 
+
+veh VPae AUC 0.978
+veh VPbad AUC 0.997
+veh VPbba AUC 0.940
+veh VPdx AUC 0.986
+veh VPgaa AUC 0.980
+veh VPgab AUC 0.957
+veh VPgac AUC 0.952
+veh VPgae AUC 0.964
+veh VPgag AUC 0.975
+veh VPgah AUC 0.950
+veh VPgal AUC 0.979
+veh VPgam AUC 0.966
+veh VPih AUC 0.940
+veh VPii AUC 0.990
+veh VPja AUC 0.978
+
+== veh ==
+per-subject AUC mean 0.969  >0.5: 15/15  Wilcoxon p=0.0000
+pooled AUC 0.970  ECE 0.018  Brier 0.059
+error at coverage 100%: 0.078  80%: 0.027  60%: 0.019  40%: 0.018  20%: 0.025 
+
