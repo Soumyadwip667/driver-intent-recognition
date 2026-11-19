@@ -1,0 +1,19 @@
+VPae ridge 0.524  trees 0.443
+VPbad ridge 0.515  trees 0.491
+VPbba ridge 0.502  trees 0.436
+VPdx ridge 0.510  trees 0.430
+VPgaa ridge 0.533  trees 0.481
+VPgab ridge 0.587  trees 0.507
+VPgac ridge 0.558  trees 0.544
+VPgae ridge 0.530  trees 0.463
+VPgag ridge 0.592  trees 0.527
+VPgah ridge 0.584  trees 0.493
+VPgal ridge 0.540  trees 0.430
+VPgam ridge 0.490  trees 0.482
+VPih ridge 0.521  trees 0.461
+VPii ridge 0.548  trees 0.502
+VPja ridge 0.525  trees 0.517
+
+MEAN over 15 subjects (window -1.0..-0.5 s)
+ridge residual       mean 0.537  >0.5: 14/15  Wilcoxon p=0.0001
+nonlinear residual   mean 0.480  >0.5: 5/15  Wilcoxon p=0.9681
